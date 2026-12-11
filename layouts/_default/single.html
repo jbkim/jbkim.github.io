@@ -1,0 +1,17 @@
+{{ define "main" }}
+<article class="post">
+<header class="posthead">
+  <p class="eyebrow">{{ with .GetTerms "categories" }}{{ range $i, $t := . }}{{ if $i }} · {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}</p>
+  <h1>{{ .Title }}</h1>
+  <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006년 1월 2일" }}</time></p>
+</header>
+{{ with .Params.missing_images }}<p class="notice">이 글은 옛 블로그를 옮기는 과정에서 원본 이미지 {{ . }}개를 잃었음.</p>{{ end }}
+{{ with .Params.cover }}<p><img src="{{ . }}" alt=""></p>{{ end }}
+<div class="content">{{ .Content }}</div>
+{{ with .GetTerms "tags" }}<p class="tags">{{ range . }}<a class="chip small" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>{{ end }}</p>{{ end }}
+<nav class="prevnext" aria-label="이전 글, 다음 글">
+  {{ with .NextInSection }}<a class="card" href="{{ .RelPermalink }}"><span class="meta">← 이전 글</span>{{ .Title }}</a>{{ else }}<span></span>{{ end }}
+  {{ with .PrevInSection }}<a class="card right" href="{{ .RelPermalink }}"><span class="meta">다음 글 →</span>{{ .Title }}</a>{{ end }}
+</nav>
+</article>
+{{ end }}

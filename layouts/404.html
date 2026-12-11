@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section class="hero">
+  <p class="eyebrow">404</p>
+  <h1>찾는 글이 없음.</h1>
+  <p class="lead">주소가 바뀌었거나 옮기지 않은 글일 수 있음. 검색으로 찾아보면 됨.</p>
+  <form class="searchbox" action="{{ "search/" | relURL }}" method="get" role="search">
+    <label class="vh" for="hq">블로그 검색</label>
+    <input id="hq" name="q" type="search" placeholder="예: 아두이노, nRF, J-LINK">
+    <button class="btn" type="submit">검색</button>
+  </form>
+  <p><a class="btn ghost" href="{{ "/" | relURL }}">처음으로</a></p>
+</section>
+{{ end }}

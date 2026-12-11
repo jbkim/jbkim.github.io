@@ -1,0 +1,8 @@
+{{ define "main" }}
+<section class="pagehead">
+  <p class="eyebrow">{{ with .Data.Singular }}{{ if eq . "category" }}카테고리{{ else if eq . "tag" }}태그{{ end }}{{ end }}</p>
+  <h1>{{ .Title }}</h1>
+  <p class="meta">글 {{ len .Pages }}개</p>
+</section>
+<ul class="postlist">{{ range .Pages }}{{ partial "postitem.html" . }}{{ end }}</ul>
+{{ end }}

@@ -1,0 +1,12 @@
+{{ define "main" }}
+<section class="pagehead">
+  <h1>검색</h1>
+  <div class="searchbox">
+    <label class="vh" for="q">블로그 검색</label>
+    <input id="q" type="search" placeholder="제목·본문 검색 (예: 아두이노, nRF, ARM)" autofocus>
+  </div>
+  <p class="meta" id="cnt"></p>
+</section>
+<ul class="postlist" id="res"></ul>
+<script src="{{ "js/search.js" | relURL }}" data-index="{{ "index.json" | relURL }}"></script>
+{{ end }}

@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{ $posts := where site.RegularPages "Section" "posts" }}
+<section class="hero">
+  <p class="eyebrow">임베디드 · 오픈 하드웨어 · IoT</p>
+  <h1>만들고, 부딪히고,<br>기록한 것들.</h1>
+  <p class="lead">{{ site.Params.description }}</p>
+  <form class="searchbox" action="{{ "search/" | relURL }}" method="get" role="search">
+    <label class="vh" for="hq">블로그 검색</label>
+    <input id="hq" name="q" type="search" placeholder="예: 아두이노, nRF, J-LINK">
+    <button class="btn" type="submit">검색</button>
+  </form>
+  <p class="meta">글 {{ len $posts }}개 · {{ (index ($posts.ByDate) 0).Date.Year }}–{{ (index ($posts.ByDate.Reverse) 0).Date.Year }}</p>
+</section>
+
+<section aria-labelledby="h-cat">
+  <h2 id="h-cat">카테고리</h2>
+  <div class="chips">{{ range first 14 site.Taxonomies.categories.ByCount }}<a class="chip" href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span>{{ .Count }}</span></a>{{ end }}<a class="chip more" href="{{ "categories/" | relURL }}">모두 보기 →</a></div>
+</section>
+
+<section aria-labelledby="h-new">
+  <h2 id="h-new">최근 글</h2>
+  <div class="cards">
+  {{ range first 6 $posts }}{{ partial "postcard.html" . }}{{ end }}
+  </div>
+</section>
+
+<section class="last" aria-labelledby="h-all">
+  <h2 id="h-all">전체 글</h2>
+  {{ range $i, $g := $posts.GroupByDate "2006" }}
+  <details class="year"{{ if lt $i 2 }} open{{ end }}>
+    <summary><span>{{ $g.Key }}</span> <span class="meta">{{ len $g.Pages }}개</span></summary>
+    <ul class="postlist">{{ range $g.Pages }}{{ partial "postitem.html" . }}{{ end }}</ul>
+  </details>
+  {{ end }}
+</section>
+{{ end }}

@@ -1,0 +1,5 @@
+<article class="card">
+  <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>{{ with .Params.categories }} · {{ index . 0 }}{{ end }}</p>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <p class="sum">{{ .Summary | plainify | htmlUnescape | truncate 90 }}</p>
+</article>

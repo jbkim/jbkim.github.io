@@ -1,0 +1,15 @@
+# 빌드 산출물
+public/
+resources/_gen/
+.hugo_build.lock
+# OS
+.DS_Store
+# 절대 올리면 안 되는 원본(WP 백업·설정·DB)
+wp-content/
+wp-config.php
+*.sql
+*.sql.gz
+*.gz
+*.zip
+users.json
+.env
