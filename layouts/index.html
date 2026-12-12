@@ -1,9 +1,8 @@
 {{ define "main" }}
 {{ $posts := where site.RegularPages "Section" "posts" }}
 <section class="hero">
-  <p class="eyebrow">임베디드 · 오픈 하드웨어 · IoT</p>
+  <p class="eyebrow">임베디드 · 오픈 하드웨어 · IoT · 헬스케어</p>
   <h1>만들고, 부딪히고,<br>기록한 것들.</h1>
-  <p class="lead">{{ site.Params.description }}</p>
   <form class="searchbox" action="{{ "search/" | relURL }}" method="get" role="search">
     <label class="vh" for="hq">블로그 검색</label>
     <input id="hq" name="q" type="search" placeholder="예: 아두이노, nRF, J-LINK">

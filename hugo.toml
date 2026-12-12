@@ -7,7 +7,7 @@ summaryLength = 60
 hasCJKLanguage = true
 
 [params]
-  description = "임베디드·오픈 하드웨어·IoT 개발 기록 (옛 openmicrolab.com 블로그 이전본)"
+  description = "임베디드·오픈 하드웨어·IoT·헬스케어 개발 기록"
 
 [permalinks]
   posts = "/:year/:month/:slug/"

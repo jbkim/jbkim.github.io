@@ -35,7 +35,8 @@
 </div></header>
 <main id="main">{{ block "main" . }}{{ end }}</main>
 <footer class="site"><div class="foot-in">
-  <p><b>{{ site.Title }}</b> · 2010–2022년 openmicrolab.com 블로그 글을 옮겨 온 보관본임</p>
+  {{- $fp := (where site.RegularPages "Section" "posts").ByDate }}
+  <p><b>{{ site.Title }}</b>{{ with $fp }} · {{ (index . 0).Date.Year }}–{{ (index .Reverse 0).Date.Year }} 개발 기록{{ end }}</p>
   <p class="meta"><a href="{{ "index.xml" | relURL }}">RSS</a> · <a href="{{ "sitemap.xml" | relURL }}">사이트맵</a></p>
 </div></footer>
 </body>
