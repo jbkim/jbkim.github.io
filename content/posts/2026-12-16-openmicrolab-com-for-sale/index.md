@@ -7,7 +7,7 @@ categories: ["Thought"]
 tags: ["도메인", "OpenMicroLab", "WordPress", "Hugo", "GitHub Pages", "Cloudflare"]
 ---
 
-2010년부터 글을 써 온 openmicrolab.com 도메인의 갱신 결제를 깜박하는 바람에 도메인을 잃었습니다. 블로그는 openmicrolab.dev로 옮겼고, 예전 도메인은 지금 995달러에 매물로 나와 있습니다.
+2010년부터 글을 써 온 openmicrolab.com 도메인의 갱신 결제를 깜박하는 바람에 도메인을 잃었다. 블로그는 openmicrolab.dev로 옮겼고, 예전 도메인은 지금 995달러에 매물로 나와 있다.
 
 ## 결제 하나를 놓쳤을 뿐인데
 
