@@ -8,17 +8,6 @@ https://openmicrolab.dev 의 Hugo 소스. 2010–2022년 openmicrolab.com(WordPr
 
 변환 스크립트와 원본 백업은 이 저장소에 두지 않음(비공개 작업 폴더에서 관리).
 
-## 화면에서 쓰기
-
-https://openmicrolab.dev/admin/ 에서 글과 이미지를 넣고 **저장**을 누르면 `master`에 commit되고, 1~2분 뒤 사이트에 나옴.
-
-- 첫 로그인: GitHub에서 fine-grained token을 만들어(저장소는 `jbkim.github.io` 하나만, 권한은 Contents: Read and write) "토큰으로 로그인"에 넣음. 토큰은 그 브라우저에 저장되므로 공용 PC에서는 쓰지 않음
-- 이미지: 본문에 붙여넣거나 끌어다 놓음. 1600px 이하 WebP로 자동 변환돼 글 폴더에 저장됨
-- 바로 공개하지 않으려면 "비공개(초안)로 저장"을 켬. 단, 저장소가 공개라 GitHub에서는 초안도 보임
-- 비밀정보 검사는 commit 뒤 배포 단계에서만 돎. 걸리면 배포는 막히지만 내용은 이미 공개 저장소에 올라간 상태이므로, 저장 전에 직접 확인함
-- 옛 글(2010~2022년에서 옮긴 글)은 본문이 HTML이라 목록에 나오지 않음. 파일을 직접 고침
-- 설정: `static/admin/config.yml`
-
 ## 새 글 쓰기
 
 ### 1. 글 폴더 만들기
