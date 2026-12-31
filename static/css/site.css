@@ -89,7 +89,6 @@ article.post{max-width:760px;margin:0 auto}
 .content h3{font-size:19px;margin:28px 0 10px}
 .content a{text-decoration-color:var(--amber);text-decoration-thickness:2px}
 .content img{max-width:100%;height:auto;border-radius:8px}
-.content video{display:block;max-width:100%;max-height:80vh;height:auto;border-radius:8px}
 .content iframe{max-width:100%}
 .content pre{background:var(--code)!important;border:1.5px solid var(--ink);border-radius:10px;padding:14px 16px;overflow:auto;font-size:13.5px;line-height:1.55}
 .content code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--mist);padding:1px 5px;border-radius:4px;font-size:88%}

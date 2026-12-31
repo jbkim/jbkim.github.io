@@ -111,7 +111,9 @@ Keep Moru's face, fur color and outfit exactly the same as in the reference imag
 
 *1화 여섯 장면. 완성 전에 모자·목도리·가방·병 색이 이어지는지 한눈에 확인했다.*
 
-<video controls preload="metadata" poster="assets/ep1-poster.jpg" src="assets/ep1.mp4"></video>
+<a href="https://youtu.be/QCeOZ3rYjGg"><img src="assets/ep1-poster.jpg" width="360" alt="모루 1화 영상 첫 화면"></a>
+
+[▶ YouTube에서 1화 보기](https://youtu.be/QCeOZ3rYjGg)
 
 *1화 「병 속의 빗소리」 완성본, 30초.*
 
@@ -141,7 +143,9 @@ $3 패스는 48시간 조건이 있어 크레딧이 사라지기 전에 몰아�
 
 *2화 장면 구성. 마지막 우편함 간판의 깨진 글자는 아쉬운 부분으로 남았다.*
 
-<video controls preload="metadata" poster="assets/ep2-poster.jpg" src="assets/ep2.mp4"></video>
+<a href="https://youtu.be/QCeOZ3rYjGg?t=30"><img src="assets/ep2-poster.jpg" width="360" alt="모루 2화 영상 첫 화면"></a>
+
+[▶ YouTube에서 2화 보기](https://youtu.be/QCeOZ3rYjGg?t=30)
 
 *2화 「첫눈 소리」 완성본, 30초.*
 
@@ -153,7 +157,9 @@ $3 패스는 48시간 조건이 있어 크레딧이 사라지기 전에 몰아�
 
 *3화 장면 구성. 연분홍·연둣빛 바람결로 봄을 표현했다.*
 
-<video controls preload="metadata" poster="assets/ep3-poster.jpg" src="assets/ep3.mp4"></video>
+<a href="https://youtu.be/QCeOZ3rYjGg?t=61"><img src="assets/ep3-poster.jpg" width="360" alt="모루 3화 영상 첫 화면"></a>
+
+[▶ YouTube에서 3화 보기](https://youtu.be/QCeOZ3rYjGg?t=61)
 
 *3화 「봄바람 소리」 완성본, 30초.*
 
@@ -203,7 +209,9 @@ $3 패스는 48시간 조건이 있어 크레딧이 사라지기 전에 몰아�
 
 *4화 장면 구성. 대사를 지정한 뒤 여섯 장면 중 다섯 장면에서 영어 대사가 또렷하게 들렸다.*
 
-<video controls preload="metadata" poster="assets/ep4-poster.jpg" src="assets/ep4.mp4"></video>
+<a href="https://youtu.be/QCeOZ3rYjGg?t=91"><img src="assets/ep4-poster.jpg" width="360" alt="모루 4화 영상 첫 화면"></a>
+
+[▶ YouTube에서 4화 보기](https://youtu.be/QCeOZ3rYjGg?t=91)
 
 *4화 「바다 소리」 완성본, 30초.*
 
@@ -219,7 +227,9 @@ $3 패스는 48시간 조건이 있어 크레딧이 사라지기 전에 몰아�
 
 *5화 장면 구성. 재생성 여유가 없어 장면마다 바로 확인하며 만들었다.*
 
-<video controls preload="metadata" poster="assets/ep5-poster.jpg" src="assets/ep5.mp4"></video>
+<a href="https://youtu.be/QCeOZ3rYjGg?t=122"><img src="assets/ep5-poster.jpg" width="360" alt="모루 5화 영상 첫 화면"></a>
+
+[▶ YouTube에서 5화 보기](https://youtu.be/QCeOZ3rYjGg?t=122)
 
 *5화 「단풍 바람 소리」 완성본, 25초.*
 
@@ -229,7 +239,9 @@ $3 패스는 48시간 조건이 있어 크레딧이 사라지기 전에 몰아�
 
 다섯 편을 자막과 음악 그대로 이어 붙여 2분 28초 합본도 만들었다. 따로 볼 때는 30초 쇼츠지만, 이어서 보면 계절이 한 바퀴 도는 작은 동화처럼 느껴진다.
 
-<video controls preload="metadata" poster="assets/season1-poster.jpg" src="assets/season1.mp4"></video>
+<a href="https://youtu.be/QCeOZ3rYjGg"><img src="assets/season1-poster.jpg" width="360" alt="모루 시즌1 합본 영상 첫 화면"></a>
+
+[▶ YouTube에서 시즌1 합본 보기](https://youtu.be/QCeOZ3rYjGg)
 
 *모루 시즌1 합본. 1화부터 5화까지 2분 28초.*
 
@@ -272,7 +284,7 @@ $3 패스는 48시간 조건이 있어 크레딧이 사라지기 전에 몰아�
 
 ## 다음은?
 
-아직 유튜브에 공개 업로드하지는 않았다. 공개 전에는 $3 패스 결과물의 상업적 사용 조건, 음악 권리, AI 생성 콘텐츠 표시 방법을 확인해야 한다.
+시즌1 합본은 [유튜브에 공개](https://youtu.be/QCeOZ3rYjGg)했다. 수익화를 하려면 그 전에 $3 패스 결과물의 상업적 사용 조건과 음악 권리를 확인해야 한다.
 
 다음 시즌을 만든다면 후킹과 다음 편 예고는 유지하되, 위기 뒤에 작은 반전을 더 넣고 싶다. 예를 들어 병을 열었더니 예상과 다른 소리가 나오거나, 받는 친구가 오히려 모루에게 새 소리를 선물하는 식이다.
 
